@@ -1,0 +1,7 @@
+app:
+  name: my-service
+  port: 8080
+
+db:
+  host: localhost
+  user: appuser
