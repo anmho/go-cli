@@ -1,0 +1,3 @@
+app:
+  name: my-service
+  port: 8080
